@@ -1,5 +1,3 @@
-# Test 1
-
 ## Kennismaking
 
 ## Hoe ging de test
