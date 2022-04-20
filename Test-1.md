@@ -1,6 +1,7 @@
 ## Kennismaking
 
 ## Hoe ging de test
+De test ging eigenlijk vrij goed, veel informatie, maar we kunnen erg veel doen met de informatie, ik zat eerst erg op de podcasts, maar ik denk dat films beter werken omdat ik graag wil werken met het uitbeelden van waar het geluid vandaan komt.
 
 ### Plan vooraf:
 Ik heb gekozen om me te focussen op de podcasts voor nu, om te zorgen dat de nuance niet weg gaat uit de transcriptie die geleverd wordt bij de podcast. Het eerste wat in me opkwam was dat kleuren te koppelen zijn aan emoties. Dat wil ik als een mooie basis gebruiken om zo verder mijn project op te bouwen, maar dan moet ik vanzelfsprekend weten of Marie iets voelt bij tekst met kleuren.
@@ -24,6 +25,7 @@ Ik heb dan ook een prototype gemaakt met 11 keer dezelfde stuk tekst en wat dege
 - Films en series missen de persoonlijke touch in hoe de tekst NU wordt geschreven
 - Wie er iets zegt is niet altijd duidelijk, er staat soms alleen tekst
 - Ondertiteling loopt soms echt achter wat erg vervelend is
+- Overdrijven mag!
 
 ### Inspiratie
 - House of leaves
