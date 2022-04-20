@@ -1,4 +1,6 @@
 ## Kennismaking
+Marie had een erg grote introductie over zichzelf erg fijn en erg leuk om te horen.
+Nu heb ik niet alles kunnen onthouden.
 
 ## Hoe ging de test
 De test ging eigenlijk vrij goed, veel informatie, maar we kunnen erg veel doen met de informatie, ik zat eerst erg op de podcasts, maar ik denk dat films beter werken omdat ik graag wil werken met het uitbeelden van waar het geluid vandaan komt.
