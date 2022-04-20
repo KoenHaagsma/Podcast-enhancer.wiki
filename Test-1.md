@@ -10,12 +10,23 @@ Ik heb gekozen om me te focussen op de podcasts voor nu, om te zorgen dat de nua
 Ik heb dan ook een prototype gemaakt met 11 keer dezelfde stuk tekst en wat degene daarbij voelt, daarom ook dat één stuk tekst op het grote van het beeld is, dit om niet af te leiden naar een andere kleur.
 
 ### Vragen:
-- Welke podcasts zou je willen beleven?
-- Hoe kan jij emoties herkennen in tekst?
-- Waar vind jij je podcasts met transcripts?
 
 ### Prototype test
+- Marie kan kleuren niet koppelen aan emoties
+- Kleuren worden in andere culturen gekoppeld aan andere emoties en dingen
+
+### Opmerkingen van anderen
+- Tekst dichtheid is belangrijk
+- Font is belangrijk
+- Omgeving is belangrijk
+
+### Inspiratie
+- House of leaves
 
 ## Conclusies
 
 ## Wat neem ik mee naar de volgende test
+- Kleuren kan ik niet helemaal gebruiken zoals ik het wou, ik zou het wel kunnen gebruiken bij de tekst, dus bijvoorbeeld een rand om het scherm of een stukje tekst een kleur geven, maar ik kan niet kleur gebruiken als hoofdonderdeel om een podcast begrijpbaar te maken voor Marie.
+- Ik wil graag het idee meenemen uit House of Leaves, tekst dichter op elkaar, tekst gek georiënteerd etc. Aan Marie haar reactie te zien vind ze dit echt een goede manier om tekst uit te beelden.
+- Ik wil nog steeds het idee van een persoon beschrijven voordat de podcast begint een goed idee, wel een korte intro omdat Marie niet een hele lange intro wilt hebben voordat iets begint, dan heeft ze er vaak al geen zin meer in.
+- 
