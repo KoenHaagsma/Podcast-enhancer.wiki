@@ -19,9 +19,11 @@ Ik heb dan ook een prototype gemaakt met 11 keer dezelfde stuk tekst en wat dege
 - Tekst dichtheid is belangrijk
 - Font is belangrijk
 - Omgeving is belangrijk
+- Kleuren kunnen soms gebruikt worden maar niet als bijvoorbeeld de zin al is: "Het is ijskoud".
 
 ### Inspiratie
 - House of leaves
+- Geronimo stilton
 
 ## Conclusies
 
