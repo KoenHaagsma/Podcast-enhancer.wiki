@@ -11,7 +11,6 @@ Ik heb dan ook een prototype gemaakt met 11 keer dezelfde stuk tekst en wat dege
 
 ### Vragen:
 - Welke podcasts zou je willen beleven?
-- Gebruik je software om podcast te luisteren?
 - Hoe kan jij emoties herkennen in tekst?
 - Waar vind jij je podcasts met transcripts?
 
