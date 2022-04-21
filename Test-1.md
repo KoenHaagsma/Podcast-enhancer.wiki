@@ -10,6 +10,8 @@ Ik heb gekozen om me te focussen op de podcasts voor nu, om te zorgen dat de nua
 
 Ik heb dan ook een prototype gemaakt met 11 keer dezelfde stuk tekst en wat degene daarbij voelt, daarom ook dat één stuk tekst op het grote van het beeld is, dit om niet af te leiden naar een andere kleur.
 
+### Prototype
+
 ### Prototype test
 - Marie kan kleuren niet koppelen aan emoties
 - Kleuren worden in andere culturen gekoppeld aan andere emoties en dingen
