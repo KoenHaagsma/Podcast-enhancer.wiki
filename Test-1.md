@@ -21,16 +21,16 @@ Ik heb dan ook een prototype gemaakt met 11 keer dezelfde stuk tekst en wat dege
 - Kleuren kunnen soms gebruikt worden, maar niet als bijvoorbeeld de zin al is: "Het is ijskoud"
 - Context is belangrijk, veel omschrijven liever teveel dan te weinig
 - Hoe wordt er in een film iets gezegd is erg belangrijk
-- Omgevingsgeluiden zijn erg belangrijk voor de algehele ervaring van een film
+- Omgevingsgeluiden zijn belangrijk voor de algehele ervaring van een film
 - Kijk naar de manier van praten van mensen naar bepaalde slang of het overdreven gepraat
-- Het is erg belangrijk om de rauwe footage te behouden dus geen vertaling maar precies zoals iemand iets zegt
+- Het is belangrijk om de rauwe footage te behouden dus geen vertaling maar precies zoals iemand iets zegt
 - Films en series missen de persoonlijke touch in hoe de tekst NU wordt geschreven
 - Wie er iets zegt is niet altijd duidelijk, er staat soms alleen tekst
-- Ondertiteling loopt soms echt achter wat erg vervelend is
+- Ondertiteling loopt soms echt achter wat vervelend is
 - Overdrijven mag!
 
 ### Inspiratie
-- House of leaves
+- House of Leaves
 - Geronimo stilton
 
 ## Wat neem ik mee naar de volgende test / Conclusies
@@ -38,5 +38,3 @@ Ik heb dan ook een prototype gemaakt met 11 keer dezelfde stuk tekst en wat dege
 - Ik wil graag het idee meenemen uit House of Leaves, tekst dichter op elkaar, tekst gek georiënteerd etc. Aan Marie haar reactie te zien vind ze dit echt een goede manier om tekst uit te beelden.
 - Ik wil nog steeds het idee van een persoon beschrijven voordat de podcast begint een goed idee, wel een korte intro omdat Marie niet een hele lange intro wilt hebben voordat iets begint, dan heeft ze er vaak al geen zin meer in.
 - Ik zou willen proberen om de tekst op basis van emotie aan te passen, emotie uitlezen met bijvoorbeeld een API op basis van wat er gesproken wordt.
-- Het is ook leuk om te kijken naar waar het geluid vandaan komt.
-- Ik wilde graag kijken naar hoe ik wat kan doen aan podcasts, maar nu ik zo erover nadenk, zou ik graag willen kijken naar hoe CC in films verbeterd zou kunnen worden.
