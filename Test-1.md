@@ -14,7 +14,7 @@ Ik heb dan ook een prototype gemaakt met 11 keer dezelfde stuk tekst en wat dege
 - Marie kan kleuren niet koppelen aan emoties
 - Kleuren worden in andere culturen gekoppeld aan andere emoties en dingen
 
-### Opmerkingen van anderen
+### Algemene punten
 - Tekst dichtheid is belangrijk
 - Font is belangrijk
 - Omgeving is belangrijk
