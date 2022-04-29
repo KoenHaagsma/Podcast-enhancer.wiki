@@ -13,3 +13,8 @@
 - Het zou handig zijn om te zien hoelang de podcast nog duurt. - Lijntje, tijdsaanduiding, progress indicator.
 - Denk ook aan de omgevingsgeluiden, het schept de sfeer. Wat voor accent hebben deze mensen.
 - Benoem het accent i.p.v. waar iemand vandaan komt.
+
+## Inzichten eigen test
+- Animeren omdat ze anders net zo goed een boek kan lezen.
+- Hele stukken tekst worden nooit heel boos gezegd hoe zien verschillende emoties eruit in 1 stuk tekst.
+- Zorg ervoor dat de tekst niet te breed is max. 9 a 10 woorden op een regel voor leesbaarheid.
