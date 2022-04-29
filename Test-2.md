@@ -28,3 +28,5 @@
 - Denk ook aan de omgevingsgeluiden, het schept de sfeer. Wat voor accent hebben deze mensen.
 - Benoem het accent i.p.v. waar iemand vandaan komt.
 - Mobile first!
+
+### Inspiratie
