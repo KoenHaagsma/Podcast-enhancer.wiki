@@ -21,6 +21,7 @@ Ik ga wel kleuren nog gebruiken omdat het toch misschien onbewust werkt, ik zal 
 
 ## Emoties in fonts
 - https://design.tutsplus.com/articles/the-psychology-of-fonts--cms-34943
+- https://blog.hubspot.com/marketing/typography-emotions
 
 
 
