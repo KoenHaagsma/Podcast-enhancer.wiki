@@ -1,5 +1,13 @@
 # Test 2
 
+### Prototype test
+- Animeren omdat ze anders net zo goed een boek kan lezen.
+- Hele stukken tekst worden nooit heel boos gezegd hoe zien verschillende emoties eruit in 1 stuk tekst.
+- Zorg ervoor dat de tekst niet te breed is max. 9 a 10 woorden op een regel voor leesbaarheid.
+- Overview van wat er komen gaat, is erg fijn voor Marie.
+- De emotie er bij te beschrijven is goed om te doen dan weet Marie hoe ze een tekst moet interpreteren.
+
+### Algemene punten
 - Marie wilt graag zelf de controle hebben over hoe snel de tekst gaat.
 - Marie wilt graag snel lezen komt dus weer terug op snel de controle te hebben.
 - Geen afleidingen naast de tekst, dus niet bijvoorbeeld een emoji die er boven staat.
@@ -14,10 +22,3 @@
 - Denk ook aan de omgevingsgeluiden, het schept de sfeer. Wat voor accent hebben deze mensen.
 - Benoem het accent i.p.v. waar iemand vandaan komt.
 - Mobile first!
-
-## Inzichten eigen test
-- Animeren omdat ze anders net zo goed een boek kan lezen.
-- Hele stukken tekst worden nooit heel boos gezegd hoe zien verschillende emoties eruit in 1 stuk tekst.
-- Zorg ervoor dat de tekst niet te breed is max. 9 a 10 woorden op een regel voor leesbaarheid.
-- Overview van wat er komen gaat, is erg fijn voor Marie.
-- De emotie er bij te beschrijven is goed om te doen dan weet Marie hoe ze een tekst moet interpreteren.
