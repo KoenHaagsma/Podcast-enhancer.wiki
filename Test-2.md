@@ -12,3 +12,4 @@
 - Het is misschien goed om te kijken naar een echte podcast en die te beschrijven.
 - Het zou handig zijn om te zien hoelang de podcast nog duurt. - Lijntje, tijdsaanduiding, progress indicator.
 - Denk ook aan de omgevingsgeluiden, het schept de sfeer. Wat voor accent hebben deze mensen.
+- Benoem het accent i.p.v. waar iemand vandaan komt.
