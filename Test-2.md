@@ -30,3 +30,5 @@
 - Mobile first!
 
 ### Inspiratie
+
+## Wat neem ik mee naar de volgende test / Conclusies
