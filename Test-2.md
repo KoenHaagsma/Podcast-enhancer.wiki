@@ -4,6 +4,8 @@
 
 ### Plan vooraf
 
+### Prototype
+
 ### Prototype test
 - Animeren omdat ze anders net zo goed een boek kan lezen.
 - Hele stukken tekst worden nooit heel boos gezegd hoe zien verschillende emoties eruit in 1 stuk tekst.
