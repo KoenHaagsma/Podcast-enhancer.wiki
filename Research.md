@@ -1,5 +1,6 @@
 # Research
 
+## Emoties en kleur
 Voorafgaand aan de eerste test heb ik in de korte tijd een beetje onderzoek gedaan naar hoe ik nuance in de tekst kan krijgen, het eerste wat in me opkwam was emotie en kleuren, ik heb dan ook wat onderzoek gedaan naar emotie en kleuren en daarop ook de eerste test gebaseerd. Kleuren met emoties:
 
 - Rood: Energiek - opvallend - warm - sterk - gevaarlijk - rijk
@@ -17,6 +18,9 @@ Voorafgaand aan de eerste test heb ik in de korte tijd een beetje onderzoek geda
 Ik heb verschillende schermen gemaakt met tekst en dan de achtergrond en de tekst een kleur gegeven om te kijken of Marie emotie kan koppelen aan kleur, dit werkte helemaal niet voor Marie, wat ik dacht, klopte niet bij wat Marie vond. Ze heeft geen idee welke kleuren passen bij welke emotie en ze zei ook nog dat het anders kan zijn per cultuur. Achteraf is dat best logisch alleen nooit achter gekomen.
 
 Ik ga wel kleuren nog gebruiken omdat het toch misschien onbewust werkt, ik zal dit gebruiken in test 2 om te kijken wat Marie er van vind, dan kan ik het in test 3 meenemen.
+
+## Emoties in fonts
+- https://design.tutsplus.com/articles/the-psychology-of-fonts--cms-34943
 
 
 
