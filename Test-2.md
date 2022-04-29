@@ -1,1 +1,14 @@
 # Test 2
+
+- Marie wilt graag zelf de controle hebben over hoe snel de tekst gaat.
+- Marie wilt graag snel lezen komt dus weer terug op snel de controle te hebben.
+- Geen afleidingen naast de tekst, dus niet bijvoorbeeld een emoji die er boven staat.
+- Kleur heeft wel iets effect, maar door middel van alleen kleur is het niet duidelijk genoeg. 
+- Bijvoorbeeld met lachen zorg ervoor dat je beschrijft wat voor lach het is wat of voor boos het is.
+- Doe iets met de flow van het praten, letterdikte, grootte, kleur etc.
+- Zorg voor ritme in de tekst een bepaald tempo, tekst kan sneller gaan langzaam gaan zorg dat die nuance duidelijk is.
+- Een podcast kan ook een verteller zijn hoe ziet dat er dan uit er zijn natuurlijk veel verschillende podcasten.
+- De mensen vooraf beschrijven is handig, wat voor types zijn het wat voor stem hebben ze, hebben ze een zware stem hoge stem.
+- Het is misschien goed om te kijken naar een echte podcast en die te beschrijven.
+- Het zou handig zijn om te zien hoelang de podcast nog duurt. - Lijntje, tijdsaanduiding, progress indicator.
+- Denk ook aan de omgevingsgeluiden, het schept de sfeer. Wat voor accent hebben deze mensen.
