@@ -30,6 +30,4 @@ De test ging veel beter dan test 1, in deze test heb ik beter mijn prototype kun
 - Benoem het accent i.p.v. waar iemand vandaan komt.
 - Mobile first!
 
-### Inspiratie
-
 ## Wat neem ik mee naar de volgende test / Conclusies
