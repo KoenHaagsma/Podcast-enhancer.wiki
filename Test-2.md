@@ -1,7 +1,7 @@
 # Test 2
 
 ## Hoe ging de test
-De test ging veel beter dan test 1, in deze test heb ik beter mijn prototype kunnen testen bij [prototype test](###-Prototype-test) staat wat ik allemaal uit de test heb. Daarnaast merk ik ook dat ik heel veel heb aan de testen van andere studenten bij [Algemene punten](###-Algemene-punten) staan de punten die ik heb opgeschreven uit de testen van medestudenten
+De test ging veel beter dan test 1, in deze test heb ik beter mijn prototype kunnen testen bij [Prototype test](###-Prototype-test) staat wat ik allemaal uit de test heb. Daarnaast merk ik ook dat ik heel veel heb aan de testen van andere studenten bij [Algemene punten](###-Algemene-punten) staan de punten die ik heb opgeschreven uit de testen van medestudenten
 
 ### Plan vooraf
 
