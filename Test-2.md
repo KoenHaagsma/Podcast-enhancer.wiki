@@ -30,4 +30,7 @@ De test ging veel beter dan test 1, in deze test heb ik beter mijn prototype kun
 - Benoem het accent i.p.v. waar iemand vandaan komt.
 - Mobile first!
 
+### Inspiratie
+Op het youtube kanaal [GRM Daily](https://www.youtube.com/channel/UCqTwKvjbTENZDGbz2si47ag) hebben ze een rubriek dat heet Daily Duppy, hierin rappen rappers een sessie. In deze video's zitten animaties van text waar ik naar gekeken heb en wat ik eventueel zou kunnen gebruiken.
+
 ## Wat neem ik mee naar de volgende test / Conclusies
