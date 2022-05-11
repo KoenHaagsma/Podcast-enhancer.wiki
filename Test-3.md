@@ -7,6 +7,7 @@ Algemene opmerkingen
 - Marie moet zich ook kunnen focussen op de video, podcasts zijn natuurlijk geen video, maar woord voor woord werkt niet, behalve als het wat vloeiender gaat.
 - Dus nog meer animeren waardoor het nog wat vloeiender in beeld komt.
 - Laat de tekst gewoon voorbij gaan waardoor Marie niet zoveel zelf hoeft te doen.
+- Progress bar aan de zijkant lijkt op een scrollbalk, horizontaal is beter in dat opzicht.
 
 Inspiratie
 - BBC heeft een goede ondertiteling met live programmering
