@@ -9,6 +9,10 @@ Algemene opmerkingen
 - Laat de tekst gewoon voorbij gaan waardoor Marie niet zoveel zelf hoeft te doen.
 - Progress bar aan de zijkant lijkt op een scrollbalk, horizontaal is beter in dat opzicht.
 - Het mag allemaal wat meer overdrevener het is evengoed nog wat te voorzichtig.
+- Geen emoticons, maar tekst heeft marie besloten.
+
+Prototype test
+
 
 Inspiratie
 - BBC heeft een goede ondertiteling met live programmering.
