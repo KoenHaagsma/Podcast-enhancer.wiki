@@ -8,7 +8,8 @@ Algemene opmerkingen
 - Dus nog meer animeren waardoor het nog wat vloeiender in beeld komt.
 - Laat de tekst gewoon voorbij gaan waardoor Marie niet zoveel zelf hoeft te doen.
 - Progress bar aan de zijkant lijkt op een scrollbalk, horizontaal is beter in dat opzicht.
+- Het mag allemaal wat meer overdrevener het is evengoed nog wat te voorzichtig.
 
 Inspiratie
-- BBC heeft een goede ondertiteling met live programmering
-- Youtube met live ondertiteling op de tv veranderd in woord voor woord terwijl het op desktop 2 lijnen al worden getoont
+- BBC heeft een goede ondertiteling met live programmering.
+- Youtube met live ondertiteling op de tv veranderd in woord voor woord terwijl het op desktop 2 lijnen al worden getoond.
