@@ -33,6 +33,12 @@ Ik heb dan ook een prototype gemaakt met 11 keer dezelfde stuk tekst en wat dege
 
 ### Wat ging goed en minder goed?
 
+**Wat ging goed?**
+De test zelf verliep goed, ik heb genoeg resultaten uit de test gekregen om verder te bouwen aan het 2e prototype, daarnaast 
+
+**Wat ging minder goed?**
+Wat iets minder goed ging is het wennen aan hoe ik moest praten met Marie, het is lastig om te focussen op Marie omdat Marie kijkt naar de tolk en je hoort de stem van de tolk, het is dus erg wennen hoe ik met Marie praat maar dat ging wel beter. Hetzelfde met vragen stellen, je stelt je vraag aan Marie en niet aan de tolk dus je kijkt Marie aan terwijl Marie je niet aankijkt.
+
 ## Inspiratie
 - [House of Leaves](https://en.wikipedia.org/wiki/House_of_Leaves)
 - [Geronimo Stilton](https://www.dewakkeremuis.nl/)
