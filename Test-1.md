@@ -12,7 +12,7 @@ Ik heb dan ook een prototype gemaakt met 11 keer dezelfde stuk tekst en wat dege
 
 ### Prototype
 
-![Prototype afbeelding](./Test_1.png)
+![Prototype afbeelding](./images/Test_1.png)
 
 ### Prototype test
 - Marie kan kleuren niet koppelen aan emoties.
