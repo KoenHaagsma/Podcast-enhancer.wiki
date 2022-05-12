@@ -1,6 +1,20 @@
 # Test 3
 
-Algemene opmerkingen
+## Hoe ging de test
+
+### Plan vooraf
+
+### Prototype
+
+### Prototype test
+- Goed dat podcast nu op mobile beschikbaar is.
+- Koppel de emotie meer aan de tekst dan aan de spreker.
+- Woord voor Woord is beter dan de tekst al displayen en dan nog een keer erover heen gaan met een highlight, dit omdat Marie de tekst al gelezen heeft voordat de highlight aan gaat. 
+- Goed dat eerst beschreven wordt wie er spreken en dat het daarna alleen over gaat naar een voornaam, de tekst.
+- Tekst nuance gaat al beter vooral in het stukje met Fantastisch daar komt echt in over hoe het woord overkomt.
+- Scrollen van de tekst moet auto gaan omdat ze dan gewoon laidback naar de podcast kan kijken.
+
+### Algemene opmerkingen
 - Waar komt het geluid vandaan is belangrijk.
 - Wie zegt wat is belangrijk.
 - Marie blijft hameren op emotie en nuance.
@@ -11,14 +25,8 @@ Algemene opmerkingen
 - Het mag allemaal wat meer overdrevener het is evengoed nog wat te voorzichtig.
 - Geen emoticons, maar tekst heeft marie besloten.
 
-Prototype test
-- Goed dat podcast nu op mobile beschikbaar is.
-- Koppel de emotie meer aan de tekst dan aan de spreker.
-- Woord voor Woord is beter dan de tekst al displayen en dan nog een keer erover heen gaan met een highlight, dit omdat Marie de tekst al gelezen heeft voordat de highlight aan gaat. 
-- Goed dat eerst beschreven wordt wie er spreken en dat het daarna alleen over gaat naar een voornaam, de tekst.
-- Tekst nuance gaat al beter vooral in het stukje met Fantastisch daar komt echt in over hoe het woord overkomt.
-- Scrollen van de tekst moet auto gaan omdat ze dan gewoon laidback naar de podcast kan kijken.
-
-Inspiratie
+### Inspiratie
 - BBC heeft een goede ondertiteling met live programmering.
 - Youtube met live ondertiteling op de tv veranderd in woord voor woord terwijl het op desktop 2 lijnen al worden getoond.
+
+## Wat neem ik mee naar de volgende test / conclusies
