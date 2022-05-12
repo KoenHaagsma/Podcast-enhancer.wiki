@@ -1,8 +1,8 @@
 ## Kennismaking
 Marie had een erg grote introductie over zichzelf erg fijn en erg leuk om te horen.
-Nu heb ik niet alles kunnen onthouden, maar wel een paar dingen: Marie is 33 jaar en sinds kort leraar aan het HvA, ze heeft altijd een tolk bij zich die voor haar praat als het ware, alleen voor haar, een tolk mag niet wat ze zegt veranderen alles wat Marie zegt moet de tolk letterlijk uitspreken. Marie is doof geboren ze weet dus ook nooit hoe iets geklinkt heeft, denk bijvoorbeeld aan een knal het kan van alles zijn voor Marie.
+Nu heb ik niet alles kunnen onthouden, maar een kleine introductie: Marie is 33 jaar en sinds kort leraar aan het HvA, ze heeft altijd een tolk bij zich die voor haar praat als het ware, alleen voor haar, een tolk mag niet wat ze zegt veranderen alles wat Marie zegt moet de tolk letterlijk uitspreken. Marie is doof geboren ze weet dus ook nooit hoe iets geklinkt heeft, denk bijvoorbeeld aan een knal het kan van alles zijn voor Marie.
 
-## Hoe ging de test ?
+## Hoe ging de test?
 De test ging eigenlijk vrij goed, veel informatie, maar we kunnen erg veel doen met de informatie, ik zat eerst erg op de podcasts, maar ik denk dat films beter werken omdat ik graag wil werken met het uitbeelden van waar het geluid vandaan komt.
 
 ### Plan vooraf:
@@ -31,11 +31,13 @@ Ik heb dan ook een prototype gemaakt met 11 keer dezelfde stuk tekst en wat dege
 - Ondertiteling loopt soms echt achter wat vervelend is.
 - Overdrijven mag!
 
-### Inspiratie
+## Inspiratie
 - [House of Leaves](https://en.wikipedia.org/wiki/House_of_Leaves)
 - [Geronimo Stilton](https://www.dewakkeremuis.nl/)
 
-## Wat neem ik mee naar de volgende test / Conclusies
+### Wat ging goed en minder goed?
+
+## Wat neem ik mee naar de volgende test / conclusies
 - Kleuren kan ik niet helemaal gebruiken zoals ik het wou, ik zou het wel kunnen gebruiken bij de tekst, dus bijvoorbeeld een rand om het scherm of een stukje tekst een kleur geven, maar ik kan niet kleur gebruiken als hoofdonderdeel om een podcast begrijpbaar te maken voor Marie.
 Ze heeft geen idee hoe ze de kleuren kan koppelen aan de emotie die er zogenaamd bij past.
 - Ik wil graag het idee meenemen uit [House of Leaves](https://en.wikipedia.org/wiki/House_of_Leaves), tekst dichter op elkaar, tekst gek georiënteerd etc. Aan Marie haar reactie te zien vind ze dit een goede manier om in de tekst meer nuance te krijgen.
