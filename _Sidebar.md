@@ -1,9 +1,6 @@
 ## Inhoud
 
 - [Home](https://github.com/KoenHaagsma/Podcast-enhancer/wiki)
-
-***
-
 - [Design principles](https://github.com/KoenHaagsma/Podcast-enhancer/wiki/Design-principles)
 - [User needs](https://github.com/KoenHaagsma/Podcast-enhancer/wiki/User-needs)
 - [Research](https://github.com/KoenHaagsma/Podcast-enhancer/wiki/Research)
