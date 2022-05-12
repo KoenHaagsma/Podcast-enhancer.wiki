@@ -6,7 +6,7 @@ Marie is 33 jaar en sinds kort leraar aan het HvA, ze heeft altijd een tolk bij 
 ## Wat?
 Voor Marie is een podcast 'luisteren' lezen dus niet hetzelfde als voor de mensen die wel kunnen horen. Voor Marie is het belangrijk dat de nuance in de tekst naar voren komt, als je tekst leest is de tekst heel plat in podcasts is het juist erg belangrijk dat de manier van praten naar voren komt, hoe zegt iemand wat, wat zijn de omgevingsgeluiden, hoe lachen mensen etc etc. Ze kan zo uren doorgaan aan wat ze mist en ze zou heel graag willen dat het naar voren komt in de tekst waardoor ze een podcast kan beleven net zoals de mensen die wel kunnen horen.
 
-# #Hoe?
+## Hoe?
 Door een ontwerp te maken in HTML, CSS en Javascript waardoor we kunnen prototypen in code en waardoor er snel een klein prototype staat. Daarnaast gaan we per week testen hoe Marie de prototypes ervaart en waardoor we nog een beter beeld krijgen van Marie.
 
 ## Waarom?
