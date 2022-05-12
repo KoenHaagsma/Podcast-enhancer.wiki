@@ -1,6 +1,7 @@
 # Test 3
 
 ## Hoe ging de test
+Deze test ging ook weer een stuk beter dan [test 2](https://github.com/KoenHaagsma/Podcast-enhancer/wiki/Test-2), vooral ook omdat iedereen steeds meer heeft, zoals ik ook in [test 1](https://github.com/KoenHaagsma/Podcast-enhancer/wiki/Test-1) beschreef is dat de algemene punten nuttiger zijn dan de eigen prototype test, er komt daar veel meer resultaat uit. Ik ben echt een voorstander van samen testen! 
 
 ### Plan vooraf
 
