@@ -8,6 +8,8 @@
 
 ![Test_3](https://user-images.githubusercontent.com/48258318/168037477-d5f8d6bb-e9cf-46ce-92e6-0346235e976d.gif)
 
+![Knipsel](https://user-images.githubusercontent.com/48258318/168037649-2113f778-96ad-430f-bc68-81abc17e3628.PNG)
+
 ### Prototype test
 - Goed dat podcast nu op mobile beschikbaar is.
 - Koppel de emotie meer aan de tekst dan aan de spreker.
