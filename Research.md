@@ -1,4 +1,5 @@
 # Research
+De meeste research kwam natuurlijk uit de testen die we met Marie hadden, er staat dan ook per test beschreven wat goed ging en wat minder ging dit is alleen research die ik gedaan heb vooraf en als ik het nodig vond. Er waren namelijk genoeg punten van Marie waar we tijd voor nodig hadden.
 
 ## Emoties en kleur
 Voorafgaand aan de eerste test heb ik in de korte tijd een beetje onderzoek gedaan naar hoe ik nuance in de tekst kan krijgen, het eerste wat in me opkwam was emotie en kleuren, ik heb dan ook wat onderzoek gedaan naar emotie en kleuren en daarop ook de eerste test gebaseerd. Kleuren met emoties:
