@@ -11,7 +11,7 @@ Daarom nu niet met kleuren gewerkt, maar echt alleen puur met de tekst omdat ik 
 
 ### Prototype
 
-_Dit prototype heb ik geen screenshot van, ter referentie kijken bij [Test 3 prototype]() omdat die er redelijk op lijkt qua lay-out._
+_Dit prototype heb ik geen screenshot van, ter referentie kijken bij [Test 3 prototype](https://github.com/KoenHaagsma/Podcast-enhancer/wiki/Test-3) omdat die er redelijk op lijkt qua lay-out._
 
 ### Prototype test
 - Animeren omdat ze anders net zo goed een boek kan lezen.
