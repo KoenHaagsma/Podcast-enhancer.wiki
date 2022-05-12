@@ -4,9 +4,9 @@
 
 ### Plan vooraf
 
-### Prototyp
+### Prototype
 
-![Video]( https://user-images.githubusercontent.com/48258318/168037179-f63d06c9-2af7-4344-9d8b-8ac6e16cfcf7.mp4)
+![Test_3](https://user-images.githubusercontent.com/48258318/168037477-d5f8d6bb-e9cf-46ce-92e6-0346235e976d.gif)
 
 ### Prototype test
 - Goed dat podcast nu op mobile beschikbaar is.
