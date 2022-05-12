@@ -1,1 +1,1 @@
-# Bijgedragen principes
+# Design principles
