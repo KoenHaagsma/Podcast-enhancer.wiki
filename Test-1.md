@@ -31,11 +31,11 @@ Ik heb dan ook een prototype gemaakt met 11 keer dezelfde stuk tekst en wat dege
 - Ondertiteling loopt soms echt achter wat vervelend is.
 - Overdrijven mag!
 
+### Wat ging goed en minder goed?
+
 ## Inspiratie
 - [House of Leaves](https://en.wikipedia.org/wiki/House_of_Leaves)
 - [Geronimo Stilton](https://www.dewakkeremuis.nl/)
-
-## Wat ging goed en minder goed?
 
 ## Wat neem ik mee naar de volgende test / conclusies
 - Kleuren kan ik niet helemaal gebruiken zoals ik het wou, ik zou het wel kunnen gebruiken bij de tekst, dus bijvoorbeeld een rand om het scherm of een stukje tekst een kleur geven, maar ik kan niet kleur gebruiken als hoofdonderdeel om een podcast begrijpbaar te maken voor Marie.
